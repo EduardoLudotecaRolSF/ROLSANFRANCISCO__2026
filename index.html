@@ -476,6 +476,55 @@ a.cta{display:inline-block;text-decoration:none}
    "texto": "🎲🐉 ¡Las aventuras no terminan! \nEl Centro Cultural San Francisco comienza su receso de verano. Allí compartimos durante todo el año nuestras tardes de juegos de rol, historias, personajes y muchísimas aventuras.\n\nQueremos agradecer al @centroculturalsf y @dirculturasanfrancisco por el enorme apoyo y por brindarnos el espacio para desarrollar esta actividad, y a todas las personas que se acercaron a compartir nuestra pasión por los juegos de rol. Les deseamos a quienes forman parte del complejo municipal un muy buen descanso y la mejor energía para este comienzo de vacaciones. \n\n🙌 Mientras el Centro Cultural permanezca cerrado, nuestra actividad estará en pausa. Posiblemente volvamos en abril de 2027, y cualquier novedad o cambio lo vamos a anunciar durante enero y febrero por este canal de Instagram. Además, si todo sale bien, tenemos la idea de organizar algo en otros espacios. ¡Atentos! No vamos a abandonar el espacio: queremos un 2027 muy productivo y demostrar, año a año, que San Francisco puede llevar adelante grandes proyectos dentro del complejo.\n\n⚔️🎲 ¡Gracias por acompañarnos y nos seguimos viendo!",
    "img": "img/whatsapp-image-2026-12-09-at-21-00-26-mxjknvei.webp",
    "url": "https://www.instagram.com/rolsanfrancisco/reel/DgwRHezOVwD/",
+   "btn": "",
+   "club": "1"
+  },
+  {
+   "titulo": "Cultural Muestra 3, 4 y 5",
+   "tipo": "novedad",
+   "fecha": "2026-12-01",
+   "club": "1",
+   "hora": "",
+   "lugar": "Mitre esq. J.J. Paso, San Francisco, Argentina",
+   "texto": "",
+   "img": "",
+   "url": "https://www.instagram.com/p/DgZtf7-pZwH/?img_index=5",
+   "btn": ""
+  },
+  {
+   "titulo": "RolSanFranciasco",
+   "tipo": "novedad",
+   "fecha": "2026-11-09",
+   "club": "1",
+   "hora": "",
+   "lugar": "Ciudad Verde (Belgrano 3124, San Francisco, Córdoba)",
+   "texto": "",
+   "img": "",
+   "url": "",
+   "btn": ""
+  },
+  {
+   "titulo": "visitamos feria del libro San Francisco ",
+   "tipo": "novedad",
+   "fecha": "2026-11-08",
+   "club": "1",
+   "hora": "",
+   "lugar": "",
+   "texto": "",
+   "img": "",
+   "url": "",
+   "btn": ""
+  },
+  {
+   "titulo": "Córdoba Rolea",
+   "tipo": "novedad",
+   "fecha": "2025-12-16",
+   "club": "1",
+   "hora": "",
+   "lugar": "",
+   "texto": "",
+   "img": "img/WhatsApp Image 2026-12-04 at 16.43.32.jpeg",
+   "url": "https://www.instagram.com/p/DST6AqgALVq/",
    "btn": ""
   }
  ],
@@ -1361,7 +1410,7 @@ function ea(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/"/g,'&
 function nl(s){return String(s==null?'':s).split(/\n\s*\n/).map(function(p){return p.replace(/\n/g,'<br>')}).join('</p><p>')}
 function su(u){u=String(u||'').trim();return /^https?:\/\//i.test(u)?u:''}
 var I=["","img/img002.webp","img/img018.webp","img/img019.webp","img/img020.webp","img/img021.webp","","","img/img022.webp","","img/img023.webp","img/img024.webp","img/img025.webp","img/img026.webp","img/img027.webp","","","","","","","","","","","","","","","img/img028.webp","img/img029.webp","img/img030.webp","img/img031.webp","img/img032.webp","img/img033.webp","img/img034.webp","img/img035.webp","img/img036.webp","img/img037.webp"];
-function im(src,e){e=e||'🎲';return '<div class="im">'+(src?'<img src="'+src+'" alt="" data-e="'+e+'" onerror="var p=this.parentNode,z=p.parentNode.querySelector(\'.zoom\');p.textContent=this.dataset.e;if(z)z.remove()">':e)+'</div>'+(src?'<span class="zoom" role="button" tabindex="0" aria-label="Ver imagen completa">🔍</span>':'')}
+function im(src,e){e=e||'🎲';if(/\.(mp4|webm)$/i.test(src||''))return '<div class="im"><video src="'+src+'" muted loop autoplay playsinline preload="metadata" style="width:100%;height:100%;object-fit:cover"></video></div>';return '<div class="im">'+(src?'<img src="'+src+'" alt="" data-e="'+e+'" onerror="var p=this.parentNode,z=p.parentNode.querySelector(\'.zoom\');p.textContent=this.dataset.e;if(z)z.remove()">':e)+'</div>'+(src?'<span class="zoom" role="button" tabindex="0" aria-label="Ver imagen completa">🔍</span>':'')}
 /* ---------- AUDIO ---------- */
 var MU=DATA.music,ti={fan:0,sci:0,ter:0,gau:0},cur=null,muted=false,vol=.5;
 function TR(c){return (MU[c]&&MU[c].tracks)||[]}
@@ -1602,4 +1651,5 @@ function x(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&am
 function ver(i){var g=J[i];[].forEach.call(T.children,function(b,j){b.style.opacity=j==i?1:.55;b.setAttribute('aria-pressed',j==i)});
 P.innerHTML='<div class="c">'+(g.img?'<img src="'+x(g.img)+'" alt="" style="max-width:100%;border-radius:10px">':'')+'<h3>'+x(g.e)+' '+x(g.n)+'</h3>'+(g.jug?'<p><b>'+x(g.jug)+'</b></p>':'')+'<p>'+x(g.d)+'</p>'+(g.como?'<p>'+x(g.como)+'</p>':'')+'<p>'+(/^https?:\/\//i.test(g.url)?'<a class="cta" href="'+x(g.url)+'" target="_blank" rel="noopener">Jugar</a>':'<b>Próximamente</b>')+'</p></div>'}
 J.forEach(function(g,i){var b=document.createElement('button');b.type='button';b.className='cta';b.style.cursor='pointer';b.textContent=(g.e||'')+' '+g.n;b.onclick=function(){ver(i)};T.appendChild(b)});if(J.length)ver(0)})();</script>
+<script>(function(){var l=document.querySelector('header .logo'),n=0,t;if(l)l.addEventListener('click',function(){n++;clearTimeout(t);t=setTimeout(function(){n=0},2500);if(n>=7){n=0;location.href='editor.html'}})})();</script>
 </body></html>
